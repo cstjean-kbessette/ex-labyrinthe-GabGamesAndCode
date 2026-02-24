@@ -1,0 +1,37 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "run_bash_script",
+            "type": "shell",
+            "command": "/bin/bash",
+            "args": [
+                "${workspaceFolder}/Launch.sh"
+            ],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
+
+// {
+//   "version": "2.0.0",
+//   "tasks": [
+//     {
+//       "label": "Run Script in Konsole with JSON",
+//       "type": "shell",
+//       "command": "konsole --hold -e /bin/bash -c './Launch.sh \"$(cat input.json)\"'",
+//       "options": {
+//         "cwd": "${workspaceFolder}"
+//       },
+//       "problemMatcher": [],
+//       "group": {
+//         "kind": "build",
+//         "isDefault": true
+//       }
+//     }
+//   ]
+// }

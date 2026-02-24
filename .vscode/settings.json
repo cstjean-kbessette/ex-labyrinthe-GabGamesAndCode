@@ -1,0 +1,5 @@
+{
+    "dotnet.defaultSolution": "Exercice_Cours4.sln",
+    "terminal.external.linux.path": "/usr/bin/konsole",
+    "terminal.external.linux.args": ["--hold", "-e"] 
+}

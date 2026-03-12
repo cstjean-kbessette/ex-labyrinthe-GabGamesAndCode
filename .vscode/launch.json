@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch Bash Script in Konsole",
+            "type": "", // You might need a Bash debugger extension for this type
+            "request": "launch",
+            "console": "externalTerminal", // This is key to open an external window
+            "program": "${file}", // Launches the currently active script file
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
